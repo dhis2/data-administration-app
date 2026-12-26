@@ -4,13 +4,14 @@
 # Viktor Varland <viktor@dhis2.org>, 2024
 # Em Le <em.hispvietnam@gmail.com>, 2025
 # Sokna, 2026
+# Kiry Heng, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
 "POT-Creation-Date: 2026-02-11T13:12:36.617Z\n"
 "PO-Revision-Date: 2019-06-26 08:00+0000\n"
-"Last-Translator: Sokna, 2026\n"
+"Last-Translator: Kiry Heng, 2026\n"
 "Language-Team: Khmer (https://app.transifex.com/hisp-uio/teams/100509/km/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -677,7 +678,7 @@ msgid "Maps"
 msgstr "ផែនទី"
 
 msgid "Indicator groups"
-msgstr ""
+msgstr "ក្រុមសូចនាករ"
 
 msgid "Charts"
 msgstr "គំនូសតាង(ក្រាប)"
